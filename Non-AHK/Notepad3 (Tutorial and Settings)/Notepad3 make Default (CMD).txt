@@ -1,0 +1,38 @@
+Make Notepad3 the default editor (when press Edit)
+
+Notepad3\Notepad3.exe
+
+1. Uninstall Notepad
+2. Use DefaultProgramsEditor, add an Edit option, make it open notepad3.exe, set it to all context menus
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DISREGARD: (THIS GETS RID OF THE EDIT OPTION)
+2. Copy and paste these commands (in order) into cmd
+
+
+
+
+reg add "HKLM\Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\notepad.exe" /v "Debugger" /t REG_SZ /d "\"%ProgramFiles%\Notepad3\Notepad3.exe\" -notepadStyleCmdline -z" /f
+
+reg add "HKLM\Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\notepad.exe\0" /v "FilterFullPath" /t REG_SZ /d "%ProgramFiles%\Notepad3\Notepad3.exe" /f
+
+reg add "HKLM\Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\notepad.exe\1" /v "FilterFullPath" /t REG_SZ /d "%ProgramFiles%\Notepad3\Notepad3.exe" /f
+
+reg add "HKLM\Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\notepad.exe\2" /v "FilterFullPath" /t REG_SZ /d "%ProgramFiles%\Notepad3\Notepad3.exe" /f

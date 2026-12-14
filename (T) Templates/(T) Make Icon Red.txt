@@ -1,0 +1,2 @@
+Menu, Tray, Icon, % A_AhkPath, % (GetKeyState("CapsLock", "T") ? 1 : 4)
+Return

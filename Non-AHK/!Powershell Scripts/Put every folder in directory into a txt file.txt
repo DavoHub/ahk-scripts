@@ -1,0 +1,11 @@
+﻿# Define the path to the directory containing the folders
+$directoryPath = "C:\Users\YourName\Desktop\del3"
+
+# Define the path for the output text file (same as the directory path)
+$outputFile = Join-Path -Path $directoryPath -ChildPath "FolderNames.txt"
+
+# Get all folder names in the specified directory
+$folderNames = Get-ChildItem -Path $directoryPath -Directory | Select-Object -ExpandProperty Name
+
+# Write folder names to the output text file, each on a new line
+$folderNames | Out-File -FilePath $outputFile -Encoding UTF8

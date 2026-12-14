@@ -1,0 +1,32 @@
+clip.History := false
+; lots of clipboard handling...
+clip.History := true
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+example:
+
+
+
+
+clip.History := false
+; lots of clipboard handling...
+
+ctrl c
+change 
+ctrl v
+ctrl c again for some reason
+
+clip.History := true

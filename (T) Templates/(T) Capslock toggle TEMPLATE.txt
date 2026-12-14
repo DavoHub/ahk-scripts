@@ -1,0 +1,29 @@
+;;;;;;;;;;;; for when its on ;;;;;;;;;;;;
+#SingleInstance Force
+set_icon()
+Return
+
+~*CapsLock::set_icon()
+
+#If GetKeyState("CapsLock", "T")
+
+
+
+CapsLock & q::q
+
+
+;;;;;at end of script:
+
+set_icon() {
+    Menu, Tray, Icon, % A_AhkPath, % (GetKeyState("CapsLock", "T") ? 1 : 4)
+    Return
+}
+
+
+
+
+
+;;;;;;;;;;;; for when its off ;;;;;;;;;;;;
+#if !getkeystate("capslock", "t")
+;or
+#if not getkeystate("capslock", "t")

@@ -1,0 +1,5 @@
+{
+	"autosize" : true,
+	"cropoffset" : "0.500 -0.500",
+	"material" : "materials/circle.json"
+}

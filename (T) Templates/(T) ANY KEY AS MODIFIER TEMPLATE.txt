@@ -1,0 +1,9 @@
+1 & tab::F1
+
+~1 & tab::F1
+
+;
+;the ~ makes 1 work if pressed alone
+;
+;dont forget spacing
+;

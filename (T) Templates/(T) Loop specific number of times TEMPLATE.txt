@@ -1,0 +1,4 @@
+Loop, 5 		;loops 5 times
+    {
+        msgbox, hi
+    }

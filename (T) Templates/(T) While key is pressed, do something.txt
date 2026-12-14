@@ -1,0 +1,13 @@
+﻿~shift::
+
+while KeyIsDown := GetKeyState("shift")
+
+{
+
+Send , {LButton}
+
+Sleep , 320 ; 320 or so
+
+}
+
+return

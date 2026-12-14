@@ -1,0 +1,83 @@
+#SingleInstance force
+#NoEnv  ; Recommended for performance and compatibility with future AutoHotkey releases.
+; #Warn  ; Enable warnings to assist with detecting common errors.
+SendMode Input  ; Recommended for new scripts due to its superior speed and reliability.
+SetWorkingDir %A_ScriptDir%  ; Ensures a consistent starting directory.
+#SingleInstance Force
+SetTitleMatchMode 2
+SetBatchLines -1  ; Run the script at maximum speed.
+
+
+ 
+
+
+
+
+GroupAdd All
+
+Menu Case, Add, THE MENU, CCase
+Menu, Case, Default, THE MENU   ;makes bold
+Menu Case, Add		             ;adds line
+Menu Case, Add, &UPPERCASE, CCase 
+Menu Case, Add, &lowercase, CCase 
+Menu Case, Add
+Menu Case, Add, &Title Case, CCase 
+Menu Case, Add, &Sentence case, CCase 
+
+;	
+
+Menu More, Add, &`{...}, CCase
+Menu More, Add, &`*...*, CCase
+
+Menu Case, Add, &More Options, :More
+
+
+
+;;THE SHORTCUT;;
+ 
+F2::
+Menu Case, Show
+Return
+
+
+
+
+
+
+
+
+
+;;;;;;;;;;;;;;;;;; THE STUFF ;;;;;;;;;;;;;;;;;;;
+ 
+CCase:
+  Switch A_ThisMenuItem {
+
+    Case "THE MENU":
+	MsgBox, BOOM
+	Exit
+
+    Case "&UPPERCASE":
+        msgbox uppercase
+	
+    Case "&lowercase":
+      msgbox lowercase
+
+    Case "&Title Case":
+      msgbox title
+
+    Case "&Sentence case":
+      msgbox sentence
+;__________________________________________________________________________________________________
+
+
+
+;-----More Options--------------------------
+
+    Case "&`{...}":
+      msgbox {...}
+
+    Case "&`*...*":
+      msgbox {...}
+
+
+}

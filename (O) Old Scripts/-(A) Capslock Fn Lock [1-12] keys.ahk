@@ -1,0 +1,12 @@
+﻿Capslock & 1::F1
+Capslock & 2::F2
+Capslock & 3::F3
+Capslock & 4::F4
+Capslock & 5::F5
+Capslock & 6::F6
+Capslock & 7::F7
+Capslock & 8::F8
+Capslock & 9::F9
+Capslock & 0::F10
+Capslock & -::F11
+Capslock & =::F12

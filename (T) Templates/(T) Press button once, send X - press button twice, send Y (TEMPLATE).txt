@@ -1,0 +1,18 @@
+;(T) Press button once, send X - press button twice, send Y (TEMPLATE)
+;capslock
+
+
+$CapsLock::
+    KeyWait CapsLock, T0.25
+        if ErrorLevel
+            CapsLockMenu()
+        else
+        {
+            KeyWait CapsLock, D T0.25
+            if ErrorLevel
+                CopyClipboard()
+            else
+                Send ^v
+        }
+    KeyWait CapsLock
+return

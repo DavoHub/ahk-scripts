@@ -1,0 +1,53 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<head>
+<title>Note List Editor Help</title>
+</head>
+<body bgcolor="#F0F0F0" leftmargin="10" topmargin="10">
+<font face="Arial" size="2">
+The Note List Editor is used to maintain a list of notes that can be selected from when adding or editing a Reminder.
+<br><br>
+<span style="color: darkblue"><span style="font-size: 120%; line-height: normal"><span style="font-weight: bold">Actions</span></span></span>
+<br>
+    <ul>
+    <li><span style="font-weight: bold">Add</span>. To create a new note, select the position in the Note List where a new note is to be added and press the <span style="color: brown"><span style="font-weight: bold">Add</span></span> button.<br><br>
+    <li><span style="font-weight: bold">Edit</span>. To edit a Note, select the desired Note item and press F2. An "Edit Note" dialog will pop up.<br><br>
+    <li><span style="font-weight: bold">Delete</span>. To delete a Note, select the desired Note List item and press the <span style="color: brown"><span style="font-weight: bold">Del</span></span> button.<br><br>
+    <li><span style="font-weight: bold">Sequence</span>. To change to the order in which the list is displayed, select the desired Note List item and click on the <span style="color: brown"><span style="font-weight: bold">Up</span></span> or <span style="color: brown"><span style="font-weight: bold">Dn</span></span> button to move the selected item up or down in the list.
+    </ul>
+<span style="color: darkblue"><span style="font-size: 120%; line-height: normal"><span style="font-weight: bold">Keyboard Shortcuts</span></span></span><br>
+    <ul>
+    <span style="font-weight: bold">Insert</span> - Add a new Note.<br>
+    <span style="font-weight: bold">F2</span> - Edit the selected Note.<br>
+    <span style="font-weight: bold">Delete</span> -  Delete the selected Note.<br>
+    <br>
+    <span style="font-weight: bold">Ctrl+Alt+Up</span> - Move selected Note to the top.<br>
+    <span style="font-weight: bold">Alt+Up</span> - Move selected Note up 1 position.<br>
+    <span style="font-weight: bold">Alt+Down</span> - Move selected Note down 1 position.<br>
+    <span style="font-weight: bold">Ctrl+Alt+Down</span> - Move selected Note to the bottom.<br>
+    <br>
+    <span style="font-weight: bold">Ctrl+T</span> - Sort the Notes in ascending order.<br>
+    <span style="font-weight: bold">Ctrl+Shift+T</span> - Sort the Notes in descending order.<br>
+    </ul>
+<span style="font-size: 120%; line-height: normal"><span style="color: Navy"><span style="font-weight: bold">Text-To-Speech</span></span></span><br>
+    <ul>
+    <li><span style="font-weight: bold">XML</span>.  The Note text can include <a href="http://en.wikipedia.org/wiki/XML" target="_blank" class="postlink">XML</a> which can be used to instruct the Text-To-Speech engine to change speed, volume, pronunciation, etc.  If unsure about the capabilities or the syntax, the following is an XML Text-To-Speech Tutorial (SAPI 5.3):<br><br>
+        <ul><a href="http://tinyurl.com/yk7b4nm" target="_blank" class="postlink">http://tinyurl.com/yk7b4nm</a></ul><br>
+    Be sure to test the XML code before using it in an active alarm.  If the XML contains syntax errors or contains SAPI tags that cannot be executed (Ex: Voice not found), AutoHotkey will generate a COM error which will usually stop the script with an error dialog and with a "Continue running script?" prompt.<br><br>
+    <li><span style="font-weight: bold">Metadata</span>.  The Note text can contain date/time metadata which is converted in real-time for the Text-To-Speech engine when the alarm window is displayed.  The format is {$Date$<span style="color: Red"><span style="font-weight: bold">X</span></span>} or {$Time$<span style="color: Red"><span style="font-weight: bold">X</span></span>} where <span style="color: Red"><span style="font-weight: bold">X</span></span> is an AutoHotkey date/time format.  See the AutoHotkey documentation (keyword: <a href="http://ahkscript.org/docs/commands/FormatTime.htm" target="_blank" class="postlink">FormatTime</a>) for a list of date/time formats.<br><br>
+    Note: If <span style="color: Red"><span style="font-weight: bold">X</span></span> is blank/null when using the $Date$ key, Ex: {$Date$}, normal formatting rules are observed.  However, if <span style="color: Red"><span style="font-weight: bold">X</span></span> is blank/null when using the $Time$ key, Ex: {$Time$}, the "Time" date/time format is automatically used, i.e. {$Time$Time}.  The "Time" format is a time representation for the user's locale, such as 5:26 PM.<br><br>
+    A few usage examples:<br>
+        <ul><br>
+        Today is {$Date$LongDate}.<br>
+        The time is {$Time$}.<br>
+        The current month is {$Date$MMMM}.<br>
+        It is the {$Date$d}th day of the month.<br>
+        The year is {$Date$yyyy}.<br>
+        </ul>
+    </ul>
+<span style="color: darkblue"><span style="font-size: 120%; line-height: normal"><span style="font-weight: bold">Additional Stuff</span></span></span>
+    <ul>
+    <li>Changes to the Note List will only be saved when the main <span style="color: brown"><span style="font-weight: bold">Save</span></span> button is pressed.<br><br>
+    <li>To add a note to the bottom of the Note List, press the <span style="color: brown"><span style="font-weight: bold">Add</span></span> button <span style="text-decoration: underline">before</span> selecting any Note items or scroll to bottom of the list and click past the last item.  This will unselect all items.  Press the <span style="color: brown"><span style="font-weight: bold">Add</span></span> button and a new item will be added to the end of the list.
+    </ul>
+</body>
+</html>

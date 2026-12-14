@@ -1,0 +1,9 @@
+﻿;Accents [Alt]
+!a::SendInput {á}
+!e::SendInput {é}
+!i::SendInput {í}
+!n::SendInput {ñ}
+!o::SendInput {ó}
+!u::SendInput {ú}
+!-::SendInput {¿}
+!=::SendInput {¡}

@@ -1,0 +1,14 @@
+// ==UserScript==
+// @name        Tools Always Opened
+// @version     0.3
+// @author      Jenie
+// @namespace   ToolsAlwaysOpened
+// @description Auto click Google Images tools button
+// @include	    *://www.google.*
+// @grant       none
+// @noframes
+// @license     MIT
+// ==/UserScript==
+
+const element = document.querySelector('div[aria-haspopup="menu"]');
+if (element) element.click();

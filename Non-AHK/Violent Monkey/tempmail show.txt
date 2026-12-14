@@ -1,0 +1,25 @@
+// ==UserScript==
+// @name        New script - temp-mail.org
+// @namespace   Violentmonkey Scripts
+// @match       https://temp-mail.org/en/
+// @grant       none
+// @version     1.0
+// @author      -
+// @description 2/21/2022, 12:28:22 PM
+// ==/UserScript==
+let observer = new MutationObserver(tempMailLoad);
+observer.observe(document, {childList: true, subtree: true});
+function tempMailLoad(changes, observer) {
+	if(document.getElementById('mail') && document.getElementById('mail').value.length != 0 && !document.getElementById('mail').value.includes("Loading")) {
+		var tempMail = document.getElementById('mail').value;
+		console.log(tempMail);
+		if (tempMail) {
+			var i = document.createElement('iframe');
+			i.style.display = 'none';
+			i.onload = function() { i.parentNode.removeChild(i); };
+			i.src = "ahk-protocol-temp-mail:" + tempMail;
+			document.body.appendChild(i);
+		}
+		observer.disconnect();
+	}
+}

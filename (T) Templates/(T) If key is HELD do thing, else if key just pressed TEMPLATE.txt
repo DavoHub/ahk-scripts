@@ -1,0 +1,13 @@
+$LShift::
+Keywait, LShift, T.1
+If Errorlevel
+    Send {z down}
+Else
+{
+    Send {numpad1 down}
+    Sleep, 300
+    Send, {numpad1 up}
+}
+KeyWait LShift
+Send {z up}
+return

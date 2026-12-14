@@ -1,0 +1,1 @@
+If Tab as modifier, both scripts must be in same .ahk file

@@ -1,0 +1,1 @@
+﻿#+E::run, C:\Users\YourName\Desktop\AutoHotKey\(A) Essential

@@ -1,0 +1,13 @@
+--remote-debugging-port=9222
+
+
+
+add this to end of "C:\Program Files\Google\Chrome\Application\chrome.exe"
+
+
+
+
+
+
+finished: 
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-port=9222

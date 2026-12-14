@@ -1,0 +1,7 @@
+﻿INSTALLED MODS:
+
+-Taskbar Clock
+-Taskbar minimize/restore on scroll - Chrome Tab Switcher
+-Scroll on Taskbar
+-Middle click to close on the taskbar
+

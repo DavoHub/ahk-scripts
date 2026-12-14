@@ -1,0 +1,1 @@
+Menu, Tray, Icon, %A_WinDir%\system32\shell32.dll,297 ;set custom script icon

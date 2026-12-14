@@ -1,0 +1,39 @@
+[Metadata]
+; Contains basic information of the skin.
+Name=World Clocks
+Author=poiru | eclectic-tech
+Information=Displays the current day and time for 6 locations.
+License=Creative Commons BY-NC-SA 3.0
+Version=1.0.3
+
+[Variables]
+;Locations
+;
+; You have to set locations here.
+; There has been a change on the website, so this becomes a little more difficult.
+; Go to https://time.yandex.com/
+; Add a city you like.
+; Move mouse over that city. Click the gear icon.
+; Click "Informer".
+; Look at the displayed code. Copy the number after "geoid=" for each city, one at a time, and replace the number code after each 'Location#=' below.
+; Save this file. Refresh or Unload/Load the skin
+
+Location1=103905   
+;tel aviv
+;Los Angeles = 200
+
+Location2=202
+;New York
+
+;Location3=10393
+;London
+
+;Location4=213
+;Moscow
+
+;Location5=10619
+;Singapore
+
+;Location6=21265
+;Melbourne
+

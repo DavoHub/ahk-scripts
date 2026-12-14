@@ -1,0 +1,9 @@
+Open Settings App
+Click Devices
+Click Typing in the left column
+Click Advanced keyboard settings at the bottom
+Click Language bar options
+Choose Advanced Key Settings tab in the popup
+Select Between input languages and click Change Key Sequence...
+Set both Switch Input Language and Switch Keyboard Layout to Not Assigned
+Click OK

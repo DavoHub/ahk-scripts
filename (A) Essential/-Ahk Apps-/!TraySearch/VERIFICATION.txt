@@ -1,0 +1,27 @@
+VERIFICATION - Tray Search 1.1 - 2026-10-20
+
+Windows executable compilation passed against Microsoft .NET Framework 4.8
+reference assemblies using C# 5 syntax, warning level 4 and warnings as errors.
+The final build emitted no warnings or errors.
+
+35 core behavior checks passed using the actual SearchCore.cs on a Linux .NET
+runtime. Coverage includes search/selection/query handling, key release routing,
+geometry helpers, action-state recovery after a failed menu request, and exact
+script matching with duplicate-name/full-path rejection. Core tests do not run
+Windows UI Automation, user32, COM marshalling, or real process exit behavior.
+
+Independent review verified COM interface GUIDs, signatures and vtable offsets
+against Microsoft's SDK IDL. ID_FILE_EXIT65405 was checked against AutoHotkey
+v1/v2 resource headers. Review prompted a ten-second action watchdog, explicit
+native timeouts, stale operation tokens and a full matched path on Exit hover.
+The focused review of those changes found no remaining blocker.
+
+Not performed: actual Explorer tray search/menu/open actions, actual AutoHotkey
+exit requests, pointer focus/capture or keyboard hooks on a Windows desktop,
+update/restart execution on Windows, or elevated-script interaction.
+The Windows manual checks in README.txt are still required on the target system.
+Compilation and unit checks alone do not prove that the reported bug is fixed
+on the user's Windows build.
+
+Rebuild: Build.cmd. Core checks: Test.cmd.
+Executable SHA-256: 32d837b23bf7b111f7dba39d43438f537b46a398cdbd693f74c50da7b7f41b96

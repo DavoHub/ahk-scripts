@@ -1,0 +1,5 @@
+#include ..\Lib\UIA_Browser.ahk
+
+#include ..\..\Lib\UIA_Browser.ahk
+
+; ^goes to previous folder twice

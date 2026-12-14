@@ -1,0 +1,2 @@
+This folder includes subfolders that contain alternate versions of the program's
+executables.  This folder (and subfolders) can be deleted as needed.

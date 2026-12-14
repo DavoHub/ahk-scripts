@@ -1,0 +1,99 @@
+#SingleInstance Force
+
+Gui 1:+AlwaysOnTop -Caption +Owner
+Gui 1:Font,s12,Arial bold
+Gui 1:Color,Yellow                      ;;;Gui,1:Color, 9CC3F5;;;
+Gui 1:Add,Text,Center vStatus cBlack,Off
+Gui 1:Show,AutoSize Center Hide
+Return
+
+#+Esc::
+  GuiControl ,,Status,% (Toggle:=!Toggle)?"On":"Off"
+  Gui % "1:" (Toggle?"Show":"Hide"),% "NoActivate x" A_ScreenWidth-85 " y16"
+Return
+
+#If Toggle
+LShift::Send % "{Blind}{LShift " (GetKeyState("LShift")?"Up}":"Down}")
+
+
+#If Toggle
++`::Send ``
+
+#If Toggle
++/::Send {Shift Up}/{Shift Down}
+#If
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+;;;;;;;;;;;;;;;;IGNORE;;;;;;;;;;;;;;;;;;;;;;
+;;;Preservation of old method (goes away);;;
+
+Gui 1:+AlwaysOnTop -Caption +Owner
+Gui 1:Font,s12,Arial bold
+Gui 1:Color,Red
+Gui 1:Add,Text,Center vStatus cBlack,Off
+Gui 1:Show,AutoSize Center Hide
+Return
+
+HideGUI:
+Gui,1:Hide
+return
+
+
+
+!CapsLock::
+
+toggle := !toggle
+GuiControl,, Status, % toggle ? "On" : "Off"
+Gui,1:Show, % "NoActivate x" . A_ScreenWidth - 85 . "y16",
+SetTimer, HideGUI, -1000
+return
+
+
+#If GetKeyState("CapsLock", "T") && toggle
+
+
+*CapsLock::toggle_rbutton()
+
+toggle_rbutton() {
+    If !GetKeyState("RButton")
+       Click, Right Down
+    Else Click, Right Up
+}
+
+
+
+;Send % "{Blind}{LShift " . (GetKeyState("LShift") ? "Up}" : "Down}")

@@ -1,0 +1,22 @@
+﻿Windows Registry Editor Version 5.00
+
+[-HKEY_CURRENT_USER\Software\Classes\Directory\shell\OpenGModWorkshopPage]
+[-HKEY_CURRENT_USER\Software\Classes\Directory\shell\OpenGModWorkshopPagesMulti]
+[-HKEY_CURRENT_USER\Software\Classes\Directory\shell\OpenGModWorkshopSmart]
+[-HKEY_CURRENT_USER\Software\Classes\*\shell\OpenGModWorkshopSmart]
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\OpenGModWorkshopSmart]
+@="Open GMod Workshop Page(s)"
+"Icon"="C:\\Windows\\System32\\shell32.dll,14"
+"MultiSelectModel"="Player"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\OpenGModWorkshopSmart\command]
+@="powershell.exe -ExecutionPolicy Bypass -NoProfile -File \"C:\\Users\\YourName\\Desktop\\AutoHotKey\\(A) Essential\\-right click menu additions-\\gmod look up folder name on workshop\\Open-GModWorkshopSmart.ps1\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\OpenGModWorkshopSmart]
+@="Open GMod Workshop Page(s)"
+"Icon"="C:\\Windows\\System32\\shell32.dll,14"
+"MultiSelectModel"="Player"
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\OpenGModWorkshopSmart\command]
+@="powershell.exe -ExecutionPolicy Bypass -NoProfile -File \"C:\\Users\\YourName\\Desktop\\AutoHotKey\\(A) Essential\\-right click menu additions-\\gmod look up folder name on workshop\\Open-GModWorkshopSmart.ps1\" \"%1\""

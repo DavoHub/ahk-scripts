@@ -1,0 +1,424 @@
+{
+	"approved" : true,
+	"contentrating" : "Everyone",
+	"description" : "[h1][url=https://steamcommunity.com/app/431960/discussions/2/1752358461528200452/] ICUE Problems? [/url][/h1]",
+	"file" : "scene.json",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"24_hour_format" : 
+			{
+				"condition" : "center_settings.value && logo_mode.value ==6",
+				"index" : 10,
+				"order" : 110,
+				"text" : "24 hour Format",
+				"type" : "bool",
+				"value" : true
+			},
+			"_s" : 
+			{
+				"condition" : "particle_settings.value",
+				"index" : 24,
+				"options" : 
+				[
+					{
+						"label" : "Perspective",
+						"value" : "1"
+					},
+					{
+						"label" : "Falling",
+						"value" : "2"
+					}
+				],
+				"order" : 124,
+				"text" : "Particle Type",
+				"type" : "combo",
+				"value" : "2"
+			},
+			"background" : 
+			{
+				"condition" : "background_settings.value",
+				"index" : 1,
+				"options" : 
+				[
+					{
+						"label" : "Custom",
+						"value" : "1"
+					},
+					{
+						"label" : "Color",
+						"value" : "2"
+					}
+				],
+				"order" : 101,
+				"text" : "Background",
+				"type" : "combo",
+				"value" : "1"
+			},
+			"background_settings" : 
+			{
+				"index" : 0,
+				"order" : 100,
+				"text" : "<hr><h4>Background Settings</h4><hr>",
+				"type" : "bool",
+				"value" : false
+			},
+			"bar_settings" : 
+			{
+				"index" : 19,
+				"order" : 119,
+				"text" : "<h4><hr>Visualizer Settings<h4><hr>",
+				"type" : "bool",
+				"value" : false
+			},
+			"barcolor" : 
+			{
+				"condition" : "bar_settings.value",
+				"index" : 22,
+				"order" : 122,
+				"text" : "Bar Color",
+				"type" : "color",
+				"value" : "1 1 1"
+			},
+			"barcount1" : 
+			{
+				"condition" : "bar_settings.value",
+				"fraction" : false,
+				"index" : 21,
+				"max" : 128,
+				"min" : 16,
+				"order" : 121,
+				"text" : "Bar Count",
+				"type" : "slider",
+				"value" : 128
+			},
+			"bass_shake" : 
+			{
+				"condition" : "extras.value",
+				"index" : 32,
+				"order" : 132,
+				"text" : "Enlarge",
+				"type" : "bool",
+				"value" : true
+			},
+			"blurbackground" : 
+			{
+				"condition" : "background.value ==1 && background_settings.value",
+				"fraction" : true,
+				"index" : 5,
+				"max" : 2,
+				"min" : 0,
+				"order" : 105,
+				"precision" : 2,
+				"step" : 0.1,
+				"text" : "Blur",
+				"type" : "slider",
+				"value" : 0
+			},
+			"center_settings" : 
+			{
+				"index" : 7,
+				"order" : 107,
+				"text" : "<h4><hr>Center Settings<h4><hr>",
+				"type" : "bool",
+				"value" : false
+			},
+			"chromatic_aberration" : 
+			{
+				"condition" : "extras.value",
+				"index" : 31,
+				"order" : 131,
+				"text" : "Chromatic",
+				"type" : "bool",
+				"value" : true
+			},
+			"circle" : 
+			{
+				"condition" : "",
+				"index" : 13,
+				"order" : 113,
+				"text" : "<h4><hr> Circle Settings<h4><hr>",
+				"type" : "bool",
+				"value" : false
+			},
+			"circle2" : 
+			{
+				"condition" : "circle.value",
+				"index" : 14,
+				"options" : 
+				[
+					{
+						"label" : "Custom",
+						"value" : "1"
+					},
+					{
+						"label" : "Color",
+						"value" : "2"
+					},
+					{
+						"label" : "None",
+						"value" : "3"
+					}
+				],
+				"order" : 114,
+				"text" : "Circle",
+				"type" : "combo",
+				"value" : "1"
+			},
+			"circle_color" : 
+			{
+				"condition" : "circle.value && circle2.value ==2",
+				"index" : 16,
+				"order" : 116,
+				"text" : "Color",
+				"type" : "color",
+				"value" : "0 0 0"
+			},
+			"circle_outline" : 
+			{
+				"condition" : "outline.value && circle.value",
+				"index" : 18,
+				"order" : 118,
+				"text" : "Color",
+				"type" : "color",
+				"value" : "1 1 1"
+			},
+			"clock_1_2_hands" : 
+			{
+				"condition" : "center_settings.value && logo_mode.value ==5",
+				"index" : 12,
+				"order" : 112,
+				"text" : "Clock Hand",
+				"type" : "color",
+				"value" : "1 0 0"
+			},
+			"color" : 
+			{
+				"condition" : "background.value ==2 && background_settings.value",
+				"index" : 3,
+				"order" : 103,
+				"text" : "Color",
+				"type" : "color",
+				"value" : "0 0 0"
+			},
+			"custombackground" : 
+			{
+				"condition" : "background.value ==1 && background_settings.value",
+				"index" : 2,
+				"order" : 102,
+				"text" : "Custom Background",
+				"type" : "scenetexture",
+				"value" : ""
+			},
+			"customcircle" : 
+			{
+				"condition" : "circle.value && circle2.value ==1",
+				"index" : 15,
+				"order" : 115,
+				"text" : "Custom Circle",
+				"type" : "scenetexture",
+				"value" : ""
+			},
+			"darken" : 
+			{
+				"condition" : "background.value ==1 && background_settings.value",
+				"fraction" : true,
+				"index" : 4,
+				"max" : 0.9,
+				"min" : 0,
+				"order" : 104,
+				"precision" : 2,
+				"step" : 0.1,
+				"text" : "Darken",
+				"type" : "slider",
+				"value" : 0
+			},
+			"extras" : 
+			{
+				"index" : 30,
+				"order" : 130,
+				"text" : "<h4><hr> Responsive Settings<h4><hr>",
+				"type" : "bool",
+				"value" : false
+			},
+			"foreground" : 
+			{
+				"condition" : "particle_settings.value",
+				"fraction" : false,
+				"index" : 29,
+				"max" : 1,
+				"min" : 0,
+				"order" : 129,
+				"text" : "Foreground",
+				"type" : "slider",
+				"value" : 0
+			},
+			"logo_color" : 
+			{
+				"condition" : "center_settings.value",
+				"index" : 11,
+				"order" : 111,
+				"text" : "Color",
+				"type" : "color",
+				"value" : "1 1 1"
+			},
+			"logo_mode" : 
+			{
+				"condition" : "center_settings.value",
+				"index" : 8,
+				"options" : 
+				[
+					{
+						"label" : "Windows",
+						"value" : "1"
+					},
+					{
+						"label" : "Analog Clock",
+						"value" : "5"
+					},
+					{
+						"label" : "Digital Clock",
+						"value" : "6"
+					},
+					{
+						"label" : "None",
+						"value" : "7"
+					}
+				],
+				"order" : 108,
+				"text" : "Style",
+				"type" : "combo",
+				"value" : "1"
+			},
+			"new_property" : 
+			{
+				"condition" : "particle_settings.value && _s.value ==1",
+				"index" : 25,
+				"order" : 125,
+				"text" : "Color",
+				"type" : "color",
+				"value" : "1 1 1"
+			},
+			"outline" : 
+			{
+				"condition" : "circle.value",
+				"index" : 17,
+				"order" : 117,
+				"text" : "<hr><b>Outline</b><hr>",
+				"type" : "bool",
+				"value" : true
+			},
+			"particle_amount" : 
+			{
+				"condition" : "particle_settings.value",
+				"fraction" : true,
+				"index" : 27,
+				"max" : 3,
+				"min" : 0,
+				"order" : 127,
+				"precision" : 3,
+				"step" : 0.01,
+				"text" : "Amount",
+				"type" : "slider",
+				"value" : 1
+			},
+			"particle_settings" : 
+			{
+				"index" : 23,
+				"order" : 123,
+				"text" : "<h4><hr> Particles Settings<h4><hr>",
+				"type" : "bool",
+				"value" : false
+			},
+			"particle_size" : 
+			{
+				"condition" : "particle_settings.value",
+				"fraction" : true,
+				"index" : 28,
+				"max" : 3,
+				"min" : 0,
+				"order" : 128,
+				"precision" : 3,
+				"step" : 0.01,
+				"text" : "Size",
+				"type" : "slider",
+				"value" : 1
+			},
+			"rainbow_icue" : 
+			{
+				"condition" : "background_settings.value",
+				"index" : 6,
+				"order" : 106,
+				"text" : "<hr>Rainbow ICUE<hr>",
+				"type" : "bool",
+				"value" : false
+			},
+			"schemecolor" : 
+			{
+				"index" : 1,
+				"order" : 101,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0 0 0"
+			},
+			"show_seconds" : 
+			{
+				"condition" : "center_settings.value && logo_mode.value ==6",
+				"index" : 9,
+				"order" : 109,
+				"text" : "Show Seconds",
+				"type" : "bool",
+				"value" : true
+			},
+			"snow_color" : 
+			{
+				"condition" : "particle_settings.value && _s.value ==2",
+				"index" : 26,
+				"order" : 126,
+				"text" : "Color",
+				"type" : "color",
+				"value" : "1 1 1"
+			},
+			"visualizerfrequency" : 
+			{
+				"condition" : "bar_settings.value",
+				"index" : 20,
+				"options" : 
+				[
+					{
+						"label" : "16",
+						"value" : "1"
+					},
+					{
+						"label" : "32",
+						"value" : "2"
+					},
+					{
+						"label" : "64",
+						"value" : "3"
+					},
+					{
+						"label" : "None",
+						"value" : "4"
+					}
+				],
+				"order" : 120,
+				"text" : "Frequency",
+				"type" : "combo",
+				"value" : "3"
+			}
+		},
+		"supportsaudioprocessing" : true,
+		"supportsvideo" : true,
+		"supportsvideoflags" : 2
+	},
+	"preview" : "preview.gif",
+	"tags" : [ "Music" ],
+	"title" : "Windows Visualizer w/out Visualizer",
+	"type" : "scene",
+	"version" : 47,
+	"visibility" : "public",
+	"workshopid" : "2067939514",
+	"workshopurl" : "steam://url/CommunityFilePage/2067939514"
+}

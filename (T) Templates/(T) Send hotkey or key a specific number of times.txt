@@ -1,0 +1,1 @@
+SendInput, {AltDown}{Left 50}{AltUp}

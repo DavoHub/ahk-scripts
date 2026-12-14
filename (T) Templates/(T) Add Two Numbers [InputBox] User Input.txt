@@ -1,0 +1,4 @@
+﻿InputBox, num1, "Enter a number", "Please enter the first number:"
+InputBox, num2, "Enter another number", "Please enter the second number:"
+result := num1 + num2
+msgbox % "The result of adding these two numbers is: " . result

@@ -1,0 +1,30 @@
+SetKeyDelay 150,50
+
+Gui OSD:New,+AlwaysOnTop +ToolWindow -Caption      
+Gui OSD:Font,s48                                     
+Gui OSD:Add,Text,x0 y0 r1 Center -E0x200,1 2 or 3? 
+
+^1::Gui OSD:Show,w340 h80,OSD                     
+
+#If WinExist("OSD")                               
+1::                                            
+  Gui OSD:Hide                                        ;  Hide the Gui
+  msgbox 1
+return
+
+2::                                       
+  Gui OSD:Hide                                        ;  Hide the Gui
+  msgbox 2
+return
+
+3::                                           
+  Gui OSD:Hide                                        ;  Hide the Gui
+  msgbox 3  
+return                          
+
+
+
+
+                                           
+$Esc::Gui OSD:Hide                          
+#If    

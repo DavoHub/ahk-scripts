@@ -1,0 +1,3866 @@
+{
+	"camera" : 
+	{
+		"center" : "0.00000 0.00000 -1.00000",
+		"eye" : "0.00000 0.00000 0.00000",
+		"up" : "0.00000 1.00000 0.00000"
+	},
+	"general" : 
+	{
+		"ambientcolor" : "0.30000 0.30000 0.30000",
+		"bloom" : false,
+		"bloomhdrfeather" : 0.1,
+		"bloomhdriterations" : 8,
+		"bloomhdrscatter" : 1.619,
+		"bloomhdrstrength" : 2.0,
+		"bloomhdrthreshold" : 1.0,
+		"bloomstrength" : 0.0,
+		"bloomthreshold" : 0.0,
+		"camerafade" : true,
+		"cameraparallax" : false,
+		"cameraparallaxamount" : 0.25,
+		"cameraparallaxdelay" : 0.1,
+		"cameraparallaxmouseinfluence" : -1.0,
+		"camerapreview" : false,
+		"camerashake" : false,
+		"camerashakeamplitude" : 0.5,
+		"camerashakeroughness" : 1.0,
+		"camerashakespeed" : 3.0,
+		"clearcolor" : "0.00000 0.00000 0.00000",
+		"clearenabled" : true,
+		"farz" : 10000.0,
+		"fov" : 50.0,
+		"hdr" : false,
+		"nearz" : 0.0099999998,
+		"orthogonalprojection" : 
+		{
+			"height" : 1080,
+			"width" : 1920
+		},
+		"skylightcolor" : "0.30000 0.30000 0.30000",
+		"zoom" : 1.0
+	},
+	"objects" : 
+	[
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 311,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "---------------------------",
+			"origin" : "897.92200 591.86902 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "512.00000 512.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "0.00784 0.00784 0.00784",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/blend/effect.json",
+					"id" : 344,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 0,
+								"TRANSFORMUV" : 0,
+								"WRITEALPHA" : 0
+							},
+							"constantshadervalues" : 
+							{
+								"multiply" : 1.0
+							},
+							"id" : 345,
+							"textures" : [ null, "882671 (1)" ],
+							"usertextures" : [ null, "custombackground" ]
+						}
+					],
+					"visible" : true
+				}
+			],
+			"id" : 342,
+			"image" : "models/util/solidlayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Solid",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "background"
+				},
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : 
+			{
+				"user" : "color",
+				"value" : "0.00000 0.00000 0.00000"
+			},
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"id" : 359,
+			"image" : "models/util/solidlayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Solid",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "background"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 528,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 0
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : 
+								{
+									"user" : "blurbackground",
+									"value" : "0.00000 0.00000"
+								}
+							},
+							"id" : 250
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 0,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : 
+								{
+									"user" : "blurbackground",
+									"value" : "0.00000 0.00000"
+								}
+							},
+							"id" : 251
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 727,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 
+								{
+									"user" : "darken",
+									"value" : 0.89999998
+								},
+								"color" : "0 0 0"
+							},
+							"id" : 728
+						}
+					],
+					"visible" : true
+				}
+			],
+			"id" : 525,
+			"image" : "models/util/fullscreenlayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Blur",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/blend/effect.json",
+					"id" : 400,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 0
+							},
+							"constantshadervalues" : 
+							{
+								"multiply" : 1.0
+							},
+							"id" : 72,
+							"textures" : [ null, "Winter" ]
+						}
+					],
+					"visible" : 
+					{
+						"user" : "rainbow_icue",
+						"value" : false
+					}
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 413,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 18
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"script" : "'use strict';\n\nimport * as WEColor from 'WEColor';\n\nlet rainbowSpeed = 0.05;\nlet rainbowSaturation = 1;\nlet rainbowBrightness = 1;\n\n/**\n * @param {Vec3} value\n */\nexport function update(value) {\n\n\tvalue = WEColor.hsv2rgb({\n\t\tx: Date.now() / 2000 * rainbowSpeed % 1,\n\t\ty: rainbowSaturation,\n\t\tz: rainbowBrightness\n\t});\n\t\n\treturn value;\n}\n",
+									"value" : "1.000 0.000 0.000"
+								}
+							},
+							"id" : 76
+						}
+					],
+					"visible" : 
+					{
+						"user" : "rainbow_icue",
+						"value" : false
+					}
+				},
+				{
+					"file" : "effects/spin/effect.json",
+					"id" : 418,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"center" : "0.5 0.5",
+								"speed" : 
+								{
+									"script" : null,
+									"value" : 0.1
+								}
+							},
+							"id" : 82
+						}
+					],
+					"visible" : 
+					{
+						"user" : "rainbow_icue",
+						"value" : false
+					}
+				}
+			],
+			"id" : 319,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : true,
+			"locktransforms" : false,
+			"name" : "ICUE",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.16100 1.16100 1.16100",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : false
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 393,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "------------------------",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 383,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 64,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 64
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 384
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 385,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 386
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 387
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1195,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1196
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 382,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 64",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "3",
+					"name" : "visualizerfrequency"
+				},
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 618,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 64,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 64
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 619
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 620,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 621
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 622
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1185,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1186
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 617,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 64",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "-1.00000 1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "3",
+					"name" : "visualizerfrequency"
+				},
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 936,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 64,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 100
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 937
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 539,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 540
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 541
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1175,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1176
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 935,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 64",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.00000 -1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "3",
+					"name" : "visualizerfrequency"
+				},
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 606,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 64,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 100
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 607
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 608,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 609
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 610
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1165,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1166
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 605,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 64",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "-1.00000 -1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "3",
+					"name" : "visualizerfrequency"
+				},
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 952,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 32,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.10000000149011612 0.10000000149011612",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 100
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.5",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 953
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 790,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 791
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 792
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1155,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1156
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 951,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 32",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 680,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 32,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.10000000149011612 0.10000000149011612",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 100
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 681
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 682,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 683
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 684
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1145,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1146
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 679,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 32",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "-1.00000 1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 960,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 32,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 100
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 961
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 803,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 804
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 805
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1135,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1136
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 959,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 32",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.00000 -1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 696,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 32,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 100
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 180",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 697
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 698,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 699
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 700
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1125,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1126
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 695,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 32",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "-1.00000 -1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 753,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 16,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 128
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 90",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 754
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 755,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 756
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 757
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1085,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1086
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 751,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 16",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.00000 -1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 809,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 16,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 128
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 90",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 810
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 811,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 812
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 813
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 814,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 818
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 808,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 16",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "-1.00000 -1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 827,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 16,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 128
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 90",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 831
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 832,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 833
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 834
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 835,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 836
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 826,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 16",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/workshop/2084198056/Simple_Audio_Bars/effect.json",
+					"id" : 844,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"ANTIALIAS" : 1,
+								"A_SMOOTH_CURVE" : 0,
+								"BLENDMODE" : 0,
+								"CLIP_HIGH" : 0,
+								"CLIP_LOW" : 1,
+								"RESOLUTION" : 16,
+								"SHAPE" : 4,
+								"TRANSPARENCY" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"Anti-alias blurring" : "0.05 0.05",
+								"Bar Color" : 
+								{
+									"user" : "barcolor",
+									"value" : "1.00000 1.00000 1.00000"
+								},
+								"Bar Count" : 
+								{
+									"user" : "barcount1",
+									"value" : 128
+								},
+								"Bar Spacing" : 0.2,
+								"Circle Start/End Angles" : "0 90",
+								"Lower/Upper Bar Bounds" : "0.397 0.475",
+								"ui_editor_properties_opacity" : 1.0
+							},
+							"id" : 845
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 846,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 847
+						},
+						{
+							"combos" : 
+							{
+								"KERNEL" : 2,
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.5 0.5"
+							},
+							"id" : 848
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 849,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 850
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 843,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Bar 16",
+			"origin" : "959.84998 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "-1.00000 1.00000 1.00000",
+			"size" : "1120.00000 1120.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "visualizerfrequency"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 745,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "------------------------",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"angles" : "0.00000 0.00000 0.00000",
+			"id" : 435,
+			"instanceoverride" : 
+			{
+				"colorn" : 
+				{
+					"script" : null,
+					"user" : "snow_color",
+					"value" : "1.000 1.000 1.000"
+				},
+				"count" : 
+				{
+					"user" : "particle_amount",
+					"value" : 1
+				},
+				"id" : 437,
+				"rate" : 
+				{
+					"script" : "'use strict';\nexport let __workshopId = '2111504995';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumValue = 0.5;\nlet maximumValue = 3;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialValue;\nconst valueDelta = maximumValue - minimumValue;\n\n/**\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialValue * (smoothValue * valueDelta + minimumValue);\n}\n\n/**\n */\nexport function init(value) {\n\tinitialValue = value;\n}\n\n",
+					"user" : null,
+					"value" : 1
+				},
+				"size" : 
+				{
+					"user" : "particle_amount",
+					"value" : 1
+				}
+			},
+			"locktransforms" : false,
+			"name" : "Snow",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"particle" : "particles/workshop/2111504995/presets/snowperspective.json",
+			"scale" : "1.00000 1.00000 0.50000",
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "_s"
+				},
+				"value" : true
+			}
+		},
+		{
+			"angles" : "0.00000 0.00000 0.00000",
+			"id" : 203,
+			"image" : null,
+			"instanceoverride" : 
+			{
+				"colorn" : 
+				{
+					"user" : "new_property",
+					"value" : "1 1 1"
+				},
+				"count" : 
+				{
+					"user" : "particle_amount",
+					"value" : 1
+				},
+				"id" : 204,
+				"lifetime" : 
+				{
+					"user" : "particle_lifetime",
+					"value" : 1
+				},
+				"rate" : 
+				{
+					"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 32; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 32;\nlet minimumValue = 0.05;\nlet maximumValue = 1.0;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialValue;\nconst valueDelta = maximumValue - minimumValue;\n\n/**\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialValue * (smoothValue * valueDelta + minimumValue);\n}\n\n/**\n */\nexport function init(value) {\n\tinitialValue = value;\n}\n\n",
+					"user" : null,
+					"value" : 1.5
+				},
+				"size" : 
+				{
+					"script" : null,
+					"user" : "particle_size",
+					"value" : 0.30000001
+				}
+			},
+			"locktransforms" : false,
+			"model" : null,
+			"name" : "Particles",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"particle" : "particles/presets/starfield.json",
+			"scale" : "1.00000 1.00000 1.00000",
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "_s"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 1601,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "------------------------",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 210,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 211
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 1075,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"script" : null,
+									"user" : "circle_outline",
+									"value" : "1.000 1.000 1.000"
+								}
+							},
+							"id" : 120
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 239,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"scale" : "0.3 0.3"
+							},
+							"id" : 240
+						},
+						{
+							"combos" : 
+							{
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.3 0.3"
+							},
+							"id" : 241
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1074,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1076
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 1063,
+			"image" : "models/outline-circle-png-round-white-icon-png-transparent-png-circle-outline-png-920_676.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "outline",
+			"origin" : "960.00000 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "0.51581 0.51400 0.51581",
+			"size" : "1024.00000 1024.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : "outline",
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 233,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 234
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blend/effect.json",
+					"id" : 947,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 0,
+								"WRITEALPHA" : 0
+							},
+							"constantshadervalues" : 
+							{
+								"multiply" : 1
+							},
+							"id" : 948,
+							"textures" : [ null, "util/black" ],
+							"usertextures" : [ null, "customcircle" ]
+						}
+					],
+					"visible" : 
+					{
+						"user" : 
+						{
+							"condition" : "1",
+							"name" : "circle2"
+						},
+						"value" : true
+					}
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1064,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 0
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 161,
+			"image" : "models/circle.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "circle",
+			"origin" : "960.00000 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "0.35000 0.35000 0.35000",
+			"size" : "1276.00000 1281.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "circle2"
+				},
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 285,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 286
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 302,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"user" : "circle_color",
+									"value" : "1.00000 1.00000 1.00000"
+								}
+							},
+							"id" : 303
+						}
+					],
+					"visible" : 
+					{
+						"user" : 
+						{
+							"condition" : "2",
+							"name" : "circle2"
+						},
+						"value" : false
+					}
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 291,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 292
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 284,
+			"image" : "models/circle.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "circle",
+			"origin" : "960.00000 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "0.35000 0.35000 0.35000",
+			"size" : "1276.00000 1281.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "circle2"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 1603,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "------------------------",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alpha" : 1.0,
+			"anchor" : "none",
+			"angles" : "0.00000 0.00000 0.00000",
+			"backgroundbrightness" : 1.0,
+			"backgroundcolor" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : 
+			{
+				"user" : "logo_color",
+				"value" : "1.00000 1.00000 1.00000"
+			},
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1056,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1057
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"font" : "fonts/Calculator.ttf",
+			"horizontalalign" : "center",
+			"id" : 798,
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Digital Clock",
+			"opaquebackground" : false,
+			"origin" : "954.27734 580.94897 0.00000",
+			"padding" : 32,
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"pointsize" : 13.0,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "197.00000 126.00000",
+			"solid" : true,
+			"text" : 
+			{
+				"script" : "'use strict';\n\nexport var scriptProperties = createScriptProperties()\n\t// Whether you want a 24h or 12h style format\n\t.addCheckbox({\n\t\tname: 'use24hFormat',\n\t\tlabel: 'ui_editor_properties_use_24h_format',\n\t\tvalue: true\n\t})\n\t// Whether you want to see the seconds or not\n\t.addCheckbox({\n\t\tname: 'showSeconds',\n\t\tlabel: 'ui_editor_properties_show_seconds',\n\t\tvalue: false\n\t})\n\t// This will be used to separate each element\n\t.addText({\n\t\tname: 'delimiter',\n\t\tlabel: 'ui_editor_properties_delimiter',\n\t\tvalue: ':'\n\t})\n\t.finish();\n\n/**\n * @param {String} value (for property 'text')\n */\nexport function update(value) {\n\tlet time = new Date();\n\tvar hours = time.getHours();\n\tif (!scriptProperties.use24hFormat) {\n\t\thours %= 12;\n\t\tif (hours == 0) {\n\t\t\thours = 12;\n\t\t}\n\t}\n\thours = (\"00\" + hours).slice(-2);\n\tlet minutes = (\"00\" + time.getMinutes()).slice(-2);\n\tvalue = hours + scriptProperties.delimiter + minutes;\n\tif (scriptProperties.showSeconds) {\n\t\tlet seconds = (\"00\" + time.getSeconds()).slice(-2);\n\t\tvalue += scriptProperties.delimiter + seconds;\n\t}\n\treturn value;\n}\n",
+				"scriptproperties" : 
+				{
+					"delimiter" : ":",
+					"showSeconds" : 
+					{
+						"user" : "show_seconds",
+						"value" : true
+					},
+					"use24hFormat" : 
+					{
+						"user" : "24_hour_format",
+						"value" : false
+					}
+				},
+				"value" : "<Clock>"
+			},
+			"verticalalign" : "center",
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "6",
+					"name" : "logo_mode"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 499,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "------------------------",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 289,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 290
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 471,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"user" : "logo_color",
+									"value" : "1 1 1"
+								}
+							},
+							"id" : 472
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1049,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1050
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 392,
+			"image" : "models/workshop/2107481179/clockface10.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "clockface",
+			"origin" : "961.44073 575.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "0.54899 0.54899 0.54899",
+			"size" : "960.00000 960.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "5",
+					"name" : "logo_mode"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : 
+			{
+				"script" : "'use strict';\nexport let __workshopId = '2107481179';\n\n/**\n * Bind this script to the angles property of a layer for a simple 2D rotation.\n */\n\nlet rotationSpeed = 0.1;\n\n/**\n * @param {Vec3} value\n */\nexport function update(value) {\n\tvalue.z = engine.timeOfDay * -720;\n\treturn value;\n}\n",
+				"value" : "0.00000 0.00000 0.00000"
+			},
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 299,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 300
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 463,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"user" : "logo_color",
+									"value" : "1 1 1"
+								}
+							},
+							"id" : 464
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1039,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1040
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 420,
+			"image" : "models/workshop/2107481179/hour_white.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "hour",
+			"origin" : "961.44073 575.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "0.45000 0.45000 0.45000",
+			"size" : "960.00000 960.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "5",
+					"name" : "logo_mode"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : 
+			{
+				"script" : "'use strict';\nexport let __workshopId = '2107481179';\n\n/**\n * Bind this script to the angles property of a layer for a simple 2D rotation.\n */\n\nlet rotationSpeed = 0.1;\n\n/**\n * @param {Vec3} value\n */\nexport function update(value) {\n\tvalue.z = ((engine.timeOfDay * 24) % 1) * -360;\n\treturn value;\n}\n",
+				"value" : "0.00000 0.00000 0.00000"
+			},
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 305,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 313
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 457,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"user" : "logo_color",
+									"value" : "1 1 1"
+								}
+							},
+							"id" : 458
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 476,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"scale" : "0.36 0.36"
+							},
+							"id" : 477
+						},
+						{
+							"combos" : 
+							{
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "0.36 0.36"
+							},
+							"id" : 478
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1029,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1030
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 424,
+			"image" : "models/workshop/2107481179/minute_white.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "minute",
+			"origin" : "961.44073 575.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "0.45000 0.45000 0.45000",
+			"size" : "960.00000 960.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "5",
+					"name" : "logo_mode"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : 
+			{
+				"script" : "'use strict';\nexport let __workshopId = '2107481179';\n\n/**\n* Bind this script to the angles property of a layer for a simple 2D rotation.\n*/\n\nlet rotationSpeed = 0.1;\n\n/**\n* @param {Vec3} value\n*/\nexport function update(value) {\nvalue.z = ((engine.timeOfDay * 1440) % 1) * -360;\nreturn value;\n}\n",
+				"value" : "0.00000 0.00000 0.00000"
+			},
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 416,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 417
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 436,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"user" : "clock_1_2_hands",
+									"value" : "1.00000 0.00000 0.00000"
+								}
+							},
+							"id" : 438
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1019,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1020
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 425,
+			"image" : "models/workshop/2107481179/seconds_white.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "seconds",
+			"origin" : "961.86292 575.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "0.54411 0.45000 0.45000",
+			"size" : "960.00000 960.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "5",
+					"name" : "logo_mode"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : 
+			{
+				"user" : "clock_1_2_hands",
+				"value" : "1.00000 0.00000 0.00000"
+			},
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 428,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 429
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 450,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"user" : "clock_1_2_hands",
+									"value" : "1.00000 0.00000 0.00000"
+								}
+							},
+							"id" : 451
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 1005,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 1006
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 426,
+			"image" : "models/workshop/2107481179/center_dot_white.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "center",
+			"origin" : "960.63312 575.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "0.76463 0.76463 0.76463",
+			"size" : "24.00000 24.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "5",
+					"name" : "logo_mode"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 432,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 29
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : "1 1 1"
+							},
+							"id" : 433
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 444,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"alpha" : 1.0,
+								"color" : 
+								{
+									"user" : "circle_color",
+									"value" : "0.00000 0.00000 0.00000"
+								}
+							},
+							"id" : 445
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 992,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 993
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 297,
+			"image" : "models/workshop/2107481179/center_dot_white.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "center",
+			"origin" : "960.63312 575.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "0.65298 0.65298 0.65298",
+			"size" : "24.00000 24.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "5",
+					"name" : "logo_mode"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 1012,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "------------------------",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/tint/effect.json",
+					"id" : 44,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 30
+							},
+							"constantshadervalues" : 
+							{
+								"alpha" : 1,
+								"color" : 
+								{
+									"user" : "logo_color",
+									"value" : "1 1 1"
+								}
+							},
+							"id" : 195
+						}
+					],
+					"visible" : 
+					{
+						"user" : 
+						{
+							"condition" : "1",
+							"name" : "logo_mode"
+						},
+						"value" : true
+					}
+				},
+				{
+					"file" : "effects/blurprecise/effect.json",
+					"id" : 405,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"constantshadervalues" : 
+							{
+								"scale" : "2 2"
+							},
+							"id" : 406
+						},
+						{
+							"combos" : 
+							{
+								"VERTICAL" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"scale" : "2 2"
+							},
+							"id" : 407
+						}
+					],
+					"visible" : true
+				},
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 851,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.035;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.00000 1.00000"
+								}
+							},
+							"id" : 852
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 65,
+			"image" : "models/5a262e3e6074c6408911a788c489d676_window-windows-10-white-icon-png-transparent-png-kindpng_860-903.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Logo",
+			"origin" : "960.00000 575.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "0.13500 0.13500 0.13500",
+			"size" : "850.00000 850.00000",
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "logo_mode"
+				},
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 819,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "------------------------",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/vhs/effect.json",
+					"id" : 101,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"BLENDMODE" : 12,
+								"GREYSCALE" : 0,
+								"INVERTARTIFACTS" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"artifacts" : 0,
+								"chromatic" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumValue = 0.0;\nlet maximumValue = 1.0;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialValue;\nconst valueDelta = maximumValue - minimumValue;\n\n/**\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialValue * (smoothValue * valueDelta + minimumValue);\n}\n\n/**\n */\nexport function init(value) {\n\tinitialValue = value;\n}\n\n",
+									"user" : null,
+									"value" : 0.17
+								},
+								"distortionspeed" : 0,
+								"distortionstrength" : 0,
+								"distortionwidth" : 0,
+								"scale" : 0,
+								"strength" : 1.0
+							},
+							"id" : 216,
+							"textures" : [ null, "util/noise" ]
+						}
+					],
+					"visible" : true
+				}
+			],
+			"id" : 98,
+			"image" : "models/util/fullscreenlayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Chromatic",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"solid" : true,
+			"visible" : 
+			{
+				"user" : "chromatic_aberration",
+				"value" : true
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 752,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "---------------------------",
+			"origin" : "897.92200 591.86902 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "512.00000 512.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"angles" : "0.00000 0.00000 0.00000",
+			"id" : 454,
+			"instanceoverride" : 
+			{
+				"alpha" : 
+				{
+					"user" : "foreground",
+					"value" : 1.0
+				},
+				"colorn" : 
+				{
+					"user" : "snow_color",
+					"value" : "1.00000 1.00000 1.00000"
+				},
+				"count" : 
+				{
+					"user" : "particle_amount",
+					"value" : 1.0
+				},
+				"id" : 456,
+				"rate" : 
+				{
+					"script" : "'use strict';\nexport let __workshopId = '2111504995';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumValue = 0.5;\nlet maximumValue = 3;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialValue;\nconst valueDelta = maximumValue - minimumValue;\n\n/**\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialValue * (smoothValue * valueDelta + minimumValue);\n}\n\n/**\n */\nexport function init(value) {\n\tinitialValue = value;\n}\n\n",
+					"value" : 1.0
+				},
+				"size" : 
+				{
+					"user" : "particle_amount",
+					"value" : 1.0
+				}
+			},
+			"locktransforms" : false,
+			"name" : "Snow",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"particle" : "particles/workshop/2111504995/presets/snowperspective.json",
+			"scale" : "1.00000 1.00000 1.00000",
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "2",
+					"name" : "_s"
+				},
+				"value" : true
+			}
+		},
+		{
+			"angles" : "0.00000 0.00000 0.00000",
+			"id" : 322,
+			"image" : null,
+			"instanceoverride" : 
+			{
+				"alpha" : 
+				{
+					"user" : "foreground",
+					"value" : 1.0
+				},
+				"colorn" : 
+				{
+					"user" : "new_property",
+					"value" : "1.00000 1.00000 1.00000"
+				},
+				"count" : 
+				{
+					"user" : "particle_amount",
+					"value" : 1.0
+				},
+				"id" : 324,
+				"lifetime" : 
+				{
+					"user" : "particle_lifetime",
+					"value" : 1.0
+				},
+				"rate" : 
+				{
+					"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 32; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 32;\nlet minimumValue = 0.05;\nlet maximumValue = 1.0;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialValue;\nconst valueDelta = maximumValue - minimumValue;\n\n/**\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialValue * (smoothValue * valueDelta + minimumValue);\n}\n\n/**\n */\nexport function init(value) {\n\tinitialValue = value;\n}\n\n",
+					"value" : 1.5
+				},
+				"size" : 
+				{
+					"user" : "particle_size",
+					"value" : 1.0
+				}
+			},
+			"locktransforms" : false,
+			"model" : null,
+			"name" : "Particles",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"particle" : "particles/presets/starfield.json",
+			"scale" : "1.00000 1.00000 1.00000",
+			"visible" : 
+			{
+				"user" : 
+				{
+					"condition" : "1",
+					"name" : "_s"
+				},
+				"value" : false
+			}
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 309,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "---------------------------",
+			"origin" : "897.92200 591.86902 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "512.00000 512.00000",
+			"solid" : true,
+			"visible" : true
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"effects" : 
+			[
+				{
+					"file" : "effects/transform/effect.json",
+					"id" : 513,
+					"name" : "",
+					"passes" : 
+					[
+						{
+							"combos" : 
+							{
+								"CLAMP" : 1,
+								"MODE" : 1
+							},
+							"constantshadervalues" : 
+							{
+								"angle" : 0.0,
+								"offset" : "0 0",
+								"scale" : 
+								{
+									"script" : "'use strict';\n\n/**\n * Configure these to control smoothing and the frequency.\n */\nlet frequencyResolution = 16; // Must be 16, 32 or 64 per channel.\nlet sourceFrequency = 0; // Must be smaller than frequencyResolution. Lower values for bass, higher for treble.\nlet smoothingRate = 16;\nlet minimumScale = 1;\nlet maximumScale = 1.02;\n\n/**\n * This creates a permanent link to the audio response data.\n */\nlet audioBuffer = engine.registerAudioBuffers(frequencyResolution);\nvar smoothValue = 0;\nvar initialScale;\nconst scaleDelta = maximumScale - minimumScale;\n\n/**\n * @param {Vec3} value\n */\nexport function update() {\n\tlet audioDelta = audioBuffer.average[sourceFrequency] - smoothValue;\n\t\n\tsmoothValue += audioDelta * engine.frametime * smoothingRate;\n\tsmoothValue = Math.min(1.0, smoothValue);\n\n\treturn initialScale.multiply(smoothValue * scaleDelta + minimumScale);\n}\n\n/**\n * @param {Vec3} value\n */\nexport function init(value) {\n\tinitialScale = value;\n}\n",
+									"user" : null,
+									"value" : "1.000 1.000"
+								}
+							},
+							"id" : 246
+						}
+					],
+					"visible" : 
+					{
+						"user" : "bass_shake",
+						"value" : true
+					}
+				}
+			],
+			"id" : 511,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "Scale",
+			"origin" : "960.00000 540.00000 0.00000",
+			"parallaxDepth" : "0.00000 0.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "1920.00000 1080.00000",
+			"solid" : true,
+			"visible" : false
+		},
+		{
+			"alignment" : "center",
+			"alpha" : 1.0,
+			"angles" : "0.00000 0.00000 0.00000",
+			"brightness" : 1.0,
+			"color" : "1.00000 1.00000 1.00000",
+			"colorBlendMode" : 0,
+			"config" : 
+			{
+				"passthrough" : true
+			},
+			"copybackground" : true,
+			"id" : 409,
+			"image" : "models/util/composelayer.json",
+			"ledsource" : false,
+			"locktransforms" : false,
+			"name" : "---------------------------",
+			"origin" : "897.92200 591.86902 0.00000",
+			"parallaxDepth" : "1.00000 1.00000",
+			"perspective" : false,
+			"scale" : "1.00000 1.00000 1.00000",
+			"size" : "512.00000 512.00000",
+			"solid" : true,
+			"visible" : true
+		}
+	],
+	"version" : 0
+}

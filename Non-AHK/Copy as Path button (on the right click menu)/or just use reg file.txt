@@ -1,0 +1,6 @@
+﻿$key = 'Registry::HKEY_CLASSES_ROOT\Allfilesystemobjects\shell\Copy Path'
+New-Item $key |
+    New-ItemProperty -Name 'Icon' -Value 'imageres.dll,242' |
+    New-ItemProperty -Name 'Position' -Value 'Bottom'
+New-Item "$key\Command" |
+    New-ItemProperty -Name '(Default)' -Value 'cmd /c echo|set /p=%1|clip'

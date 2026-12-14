@@ -1,0 +1,21 @@
+values := ["a","b","c"]
+index := 0
+a::
+	var := values[Mod(index++, 3)+1]
+	MsgBox, % var
+Return
+
+
+;=======================
+
+
+options := {1:"send 1", 2: "this is 2", 3: "option 3 it is"}
+toggleState := 0
+
+F1::
+if (toggleState > 3)
+    toggleState := 1
+else
+    ++toggleState
+send % options[toggleState]
+return

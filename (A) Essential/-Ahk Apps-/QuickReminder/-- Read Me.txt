@@ -1,0 +1,25 @@
+Execution
+---------
+Run the script (QuickReminder.AHK) or the executable (QuickReminder.EXE), but
+don't run both at the same time.
+
+
+Alternate Executables
+---------------------
+The default executable uses AutoHotkey 32-bit Unicode.  To use the ANSI or
+64-bit Unicode executable, simply copy the apporpriate executable from the
+"_Executables" folder OVER the current QuickReminder.EXE file.
+
+
+Development Files
+-----------------
+This project includes files and folders that are only needed if you want to make
+program changes.  If you just want to run the QuickReminder program
+(QuickReminder.EXE), the following files and folders can be deleted:
+
+    Name                Description
+    ----                -----------
+    _Functions          Folder.  Contains the source for included libraries and
+                        stand-alone functions.
+
+    QuickReminder.ahk   Main script.

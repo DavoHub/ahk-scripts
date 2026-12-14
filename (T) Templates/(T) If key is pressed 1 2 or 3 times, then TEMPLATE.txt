@@ -1,0 +1,50 @@
+﻿;- https://www.autohotkey.com/board/topic/146902-typing-using-the-numpad-like-on-old-phones/
+#warn
+#NoEnv
+SendMode Input
+SetWorkingDir %A_ScriptDir%
+wa:=a_screenwidth,ha:=a_screenheight,W:=(wa*50)/100,H:=(ha*90)/100
+
+$space::
+p := Morse()
+If (p = "0")		;pressed once
+    msgbox, 262208, ,1,1
+
+
+If (p = "00")		;pressed twice
+    msgbox, 262208, ,2,1
+
+
+If (p = "000")		;pressed 3 times
+    {
+    ;run,%comspec% /k
+    e4x=
+   (Ltrim join&&
+   @echo off
+   echo Clicked SPACE 3-times
+   ver
+   )
+   title2=DOS_TEST
+   run, %comspec% /T:0A /k "title %title2%&mode con lines=4000 cols=120&%e4x%,,,pid2
+   WinWait, ahk_pid %pid2%
+   WinWaitactive, ahk_pid %pid2%
+   WinMove, ahk_pid %pid2%, ,0,0,%w%,%h%       ;- move DOS window to the defined position
+   }
+return
+;------------
+esc::exitapp
+;------------
+Morse(timeout = 200) { ;
+   tout := timeout/1000
+   key := RegExReplace(A_ThisHotKey,"[\*\~\$\#\+\!\^]")
+   pattern:=""
+   Loop {
+      t := A_TickCount
+      KeyWait %key%
+      Pattern .= A_TickCount-t > timeout
+      KeyWait %key%,DT%tout%
+      If (ErrorLevel)
+         Return Pattern
+   }
+}
+;============================================================
